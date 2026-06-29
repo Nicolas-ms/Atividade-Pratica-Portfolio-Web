@@ -1,0 +1,344 @@
+/* ===== RESET BÁSICO ===== */
+/* Remove margens e paddings padrão do navegador */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== ESTILOS GLOBAIS ===== */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #fff;
+  padding-top: 60px; /* Espaço para o menu fixo */
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+section {
+  padding: 50px 0;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+section:last-of-type {
+  border-bottom: none;
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 25px;
+  color: #1a1a2e;
+}
+
+h2 {
+  font-size: 1.3rem;
+  margin-top: 25px;
+  margin-bottom: 10px;
+  color: #1a1a2e;
+}
+
+p {
+  margin-bottom: 12px;
+}
+
+a {
+  color: #1a56db;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+ul {
+  list-style: none;
+  margin-bottom: 15px;
+}
+
+ul li {
+  margin-bottom: 6px;
+  padding-left: 18px;
+  position: relative;
+}
+
+ul li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: #1a56db;
+}
+
+/* ===== HEADER / MENU ===== */
+header {
+  background-color: #1a1a2e;
+  color: #fff;
+  padding: 0 20px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  height: 60px;
+  display: flex;
+  align-items: center;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+#nav-menu {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+#nav-menu li {
+  padding-left: 0;
+  margin-bottom: 0;
+}
+
+#nav-menu li::before {
+  content: none;
+}
+
+#nav-menu a {
+  color: #fff;
+  font-weight: 500;
+  padding: 8px 0;
+}
+
+#nav-menu a:hover {
+  color: #90caf9;
+  text-decoration: none;
+}
+
+/* Botão do menu responsivo (aparece apenas em mobile) */
+#menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+/* ===== SEÇÃO SOBRE MIM ===== */
+.sobre-conteudo {
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+}
+
+.foto-perfil {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #1a1a2e;
+  flex-shrink: 0;
+}
+
+/* ===== SEÇÃO PORTFÓLIO ===== */
+.projetos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.card {
+  background-color: #f5f5f5;
+  border: 1px solid #ddd;
+  padding: 20px;
+  border-radius: 6px;
+}
+
+.card h3 {
+  margin-bottom: 8px;
+  color: #1a1a2e;
+}
+
+.card p {
+  font-size: 0.95rem;
+  margin-bottom: 15px;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #1a56db;
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-size: 0.9rem;
+}
+
+.btn:hover {
+  background-color: #1552b8;
+  text-decoration: none;
+}
+
+/* ===== SEÇÃO CONTATO ===== */
+#form-contato {
+  max-width: 500px;
+  margin-top: 15px;
+}
+
+.campo {
+  margin-bottom: 15px;
+}
+
+.campo label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.campo input,
+.campo textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-family: inherit;
+}
+
+.campo input:focus,
+.campo textarea:focus {
+  outline: none;
+  border-color: #1a56db;
+}
+
+#btn-enviar {
+  background-color: #1a1a2e;
+  color: #fff;
+  padding: 10px 24px;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+#btn-enviar:hover {
+  background-color: #2d2d4a;
+}
+
+/* Mensagem de feedback após envio do formulário */
+#mensagem-feedback {
+  margin-top: 15px;
+  font-weight: 600;
+}
+
+/* ===== RODAPÉ ===== */
+footer {
+  background-color: #1a1a2e;
+  color: #ccc;
+  text-align: center;
+  padding: 20px 0;
+  font-size: 0.9rem;
+}
+
+footer a {
+  color: #90caf9;
+}
+
+/* ===== BOTÃO DE ALTERNAR TEMA (claro/escuro) ===== */
+#toggle-tema {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  border: none;
+  background-color: #1a1a2e;
+  color: #fff;
+  font-size: 1.2rem;
+  cursor: pointer;
+  z-index: 999;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* ===== TEMA ESCURO ===== */
+/* Classe 'dark-mode' adicionada ao body pelo JavaScript */
+body.dark-mode {
+  background-color: #121212;
+  color: #e0e0e0;
+}
+
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode .card h3 {
+  color: #e0e0e0;
+}
+
+body.dark-mode section {
+  border-bottom-color: #2a2a2a;
+}
+
+body.dark-mode .card {
+  background-color: #1e1e1e;
+  border-color: #333;
+}
+
+body.dark-mode .campo input,
+body.dark-mode .campo textarea {
+  background-color: #1e1e1e;
+  border-color: #444;
+  color: #e0e0e0;
+}
+
+body.dark-mode #toggle-tema {
+  background-color: #ffd54f;
+  color: #1a1a2e;
+}
+
+body.dark-mode #btn-enviar {
+  background-color: #ffd54f;
+  color: #1a1a2e;
+}
+
+/* ===== RESPONSIVIDADE (mobile) ===== */
+@media (max-width: 600px) {
+  #menu-toggle {
+    display: block;
+  }
+
+  #nav-menu {
+    display: none;
+    flex-direction: column;
+    background-color: #1a1a2e;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    right: 0;
+    padding: 15px 20px;
+    gap: 10px;
+  }
+
+  #nav-menu.mostrar {
+    display: flex;
+  }
+
+  .sobre-conteudo {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .projetos {
+    grid-template-columns: 1fr;
+  }
+}

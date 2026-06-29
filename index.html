@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Título do site, aparece na aba do navegador -->
+  <title>Nicolas Medeiros - Portfólio</title>
+  <!-- Link para o arquivo CSS externo -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== HEADER / MENU DE NAVEGAÇÃO ===== -->
+  <!-- Menu fixo no topo com links para as 4 seções do site -->
+  <header>
+    <nav>
+      <!-- Botão do menu responsivo (aparece em telas pequenas) -->
+      <button id="menu-toggle" aria-label="Abrir menu">&#9776;</button>
+      <ul id="nav-menu">
+        <li><a href="#sobre">Sobre mim</a></li>
+        <li><a href="#formacao">Formação</a></li>
+        <li><a href="#portfolio">Portfólio</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== CONTEÚDO PRINCIPAL ===== -->
+  <main>
+
+    <!-- SEÇÃO 1: SOBRE MIM -->
+    <section id="sobre">
+      <div class="container">
+        <h1>Sobre mim</h1>
+        <div class="sobre-conteudo">
+          <img src="https://github.com/Nicolas-ms.png" alt="Foto de Nicolas Medeiros" class="foto-perfil">
+          <div>
+            <p>Olá! Me chamo <strong>Nicolas Medeiros Silva</strong>, sou estudante de Análise e Desenvolvimento de Sistemas e entusiasta de cibersegurança. Atualmente trabalho como Analista de Redes Júnior na CDNTV Tecnologia, onde atuo com monitoramento de infraestrutura, automação e análise de incidentes.</p>
+            <p>Gosto de aprender coisas novas, sou proativo na resolução de problemas e estou sempre buscando maneiras de ser mais eficiente. Tenho interesse nas áreas de Segurança, Operações, Desenvolvimento e ambientes Linux.</p>
+            <p>Nas horas vagas gosto de estudar novas tecnologias, jogar videogame, ler e passar tempo com a família e amigos.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 2: FORMAÇÃO -->
+    <section id="formacao">
+      <div class="container">
+        <h1>Formação</h1>
+
+        <h2>Formação Acadêmica</h2>
+        <ul>
+          <li><strong>Tecnólogo em Análise e Desenvolvimento de Sistemas</strong> — Centro Universitário Internacional (Uninter), Porto Alegre — 2024 a 2028 (previsão)</li>
+        </ul>
+
+        <h2>Experiência Profissional</h2>
+        <ul>
+          <li><strong>Analista de Redes Júnior</strong> — CDNTV Tecnologia (abr/2026 - atual)</li>
+          <li><strong>Estagiário de Redes</strong> — CDNTV Tecnologia (dez/2025 - abr/2026)</li>
+        </ul>
+
+        <h2>Cursos Complementares</h2>
+        <ul>
+          <li>CyberOps Associate - Cisco (em andamento)</li>
+          <li>Introduction to CyberSecurity - Cisco</li>
+          <li>Google Cybersecurity Professional Certificate – Coursera</li>
+          <li>Curso de Python 3 do Básico ao Avançado – Udemy</li>
+          <li>Curso de Algoritmos e Lógica de Programação – Udemy</li>
+          <li>Bootcamp Java Cloud Native – DIO / Bradesco</li>
+          <li>Python Essentials - Cisco NetAcad</li>
+        </ul>
+
+        <h2>Idiomas</h2>
+        <ul>
+          <li>Português — Nativo</li>
+          <li>Inglês — Técnico (leitura e compreensão)</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 3: PORTFÓLIO -->
+    <section id="portfolio">
+      <div class="container">
+        <h1>Portfólio</h1>
+        <p>Alguns projetos que desenvolvi ao longo dos meus estudos. O código fonte de todos está disponível no meu <a href="https://github.com/Nicolas-ms" target="_blank">GitHub</a>.</p>
+
+        <div class="projetos">
+          <!-- Cada projeto é um card simples -->
+          <div class="card">
+            <h3>Santander Dev Week</h3>
+            <p>API RESTful em Java criada durante o bootcamp DIO Java Cloud Native Santander.</p>
+            <a href="https://github.com/Nicolas-ms/Santander-dev-week" target="_blank" class="btn">Ver no GitHub</a>
+          </div>
+          <div class="card">
+            <h3>DIO Trilha Java</h3>
+            <p>Repositório com exercícios e desafios do bootcamp DIO de Java.</p>
+            <a href="https://github.com/Nicolas-ms/dio-trilha-java" target="_blank" class="btn">Ver no GitHub</a>
+          </div>
+          <div class="card">
+            <h3>Desafio Controle de Fluxo</h3>
+            <p>Desafio de controle de fluxo em Java, aplicando conceitos de exceções e condicionais.</p>
+            <a href="https://github.com/Nicolas-ms/Desafio-Controle-Fluxo" target="_blank" class="btn">Ver no GitHub</a>
+          </div>
+          <div class="card">
+            <h3>Kickstart Neovim</h3>
+            <p>Configuração pessoal do Neovim baseada no kickstart.nvim, voltada para desenvolvimento.</p>
+            <a href="https://github.com/Nicolas-ms/kickstart.nvim" target="_blank" class="btn">Ver no GitHub</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 4: CONTATO -->
+    <section id="contato">
+      <div class="container">
+        <h1>Contato</h1>
+        <p>Entre em contato preenchendo o formulário abaixo:</p>
+
+        <!-- Formulário de contato com validação via JavaScript -->
+        <form id="form-contato">
+          <div class="campo">
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+          </div>
+          <div class="campo">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+          </div>
+          <div class="campo">
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" rows="5" placeholder="Sua mensagem" required></textarea>
+          </div>
+          <button type="submit" id="btn-enviar">Enviar</button>
+        </form>
+
+        <!-- Div para exibir a mensagem de feedback após o envio -->
+        <div id="mensagem-feedback"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== RODAPÉ ===== -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Nicolas Medeiros Silva</p>
+      <p>
+        <a href="mailto:nicolasms721@gmail.com">nicolasms721@gmail.com</a> |
+        <a href="https://www.linkedin.com/in/nicolas-medeiross/" target="_blank">LinkedIn</a> |
+        <a href="https://github.com/Nicolas-ms" target="_blank">GitHub</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Botão para alternar entre tema claro e escuro -->
+  <button id="toggle-tema" aria-label="Alternar tema">&#9790;</button>
+
+  <!-- Link para o arquivo JavaScript externo -->
+  <script src="script.js"></script>
+</body>
+</html>
